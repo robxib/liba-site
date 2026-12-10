@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LIBA · Your favourite word.</title>
+<meta name="description" content="LIBA is a lighter holder shaped like the word. Four letters, four colours, one click. Designed in Malta. Drop 001 is coming. Sold to adults 18+.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LIBA">
+<meta property="og:title" content="LIBA · Your favourite word.">
+<meta property="og:description" content="LIBA is a lighter holder shaped like the word. Four letters, four colours, one click. Designed in Malta. Drop 001 is coming. Sold to adults 18+.">
+<meta property="og:image" content="__ORIGIN__/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Archivo';font-style:italic;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-ext-wdth-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-wdth-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Archivo';font-style:italic;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-wdth-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+<style>
+body{margin:0;background:#0B0B0C}
+a{color:#E4E4E6}a:hover{color:#FFFFFF}
+.grain{background-image:url(/assets/grain.b91d80ed.png);background-size:256px 256px}
+.hero{position:relative;min-height:760px;display:flex;align-items:center;overflow:hidden}
+.stage{position:absolute;inset:0;overflow:hidden}.st-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.st-l{position:absolute;pointer-events:none;max-width:none}
+.st-mark{position:absolute;right:-8%;top:10%;width:80%;opacity:.07;animation:drift 18s ease-in-out infinite}
+.st-liba{left:51%;top:0;height:96%;transform-origin:50% 0;animation:sw 6.5s ease-in-out infinite}
+.st-cross{left:73%;top:5%;width:17%;filter:blur(3px);opacity:.75;animation:fl 11s ease-in-out infinite}
+.st-heart{left:80%;top:58%;width:10%;animation:fl 7s ease-in-out -2s infinite}.st-star{left:42%;top:71%;width:6.5%;filter:blur(1.2px);animation:fl2 9s ease-in-out -4s infinite}
+@keyframes sw{0%,100%{transform:rotate(2.2deg)}50%{transform:rotate(-2.2deg)}}@keyframes fl{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(5deg)}}@keyframes fl2{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(8px,-10px) rotate(18deg)}}@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(-2.5%)}}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:0;pointer-events:none}
+.hero-copy{position:relative;z-index:1}
+@media (max-width:820px){
+.hero{display:block;min-height:0}
+.stage{position:relative;height:560px;height:max(560px,calc(100svh - 98px))}
+.stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:24%;background:linear-gradient(to bottom,rgba(11,11,12,0),rgba(11,11,12,.7) 55%,#0B0B0C);pointer-events:none}
+.st-bg{object-position:64% 50%}
+.st-mark{right:-62%;top:16%;width:190%}
+.st-liba{left:50%;translate:-50% 0;top:0;height:76%}
+.st-cross{left:59%;top:4%;width:44%}
+.st-heart{left:76%;top:52%;width:21%}
+.st-star{left:5%;top:57%;width:13%}
+.hdr{padding-top:10px!important;padding-bottom:10px!important}.hdr .logo svg{width:78px;height:43px}
+.tb-l{display:none}.tb-s{display:inline!important}
+.cta{padding:14px 18px!important;font-size:14px!important}
+.stat{font-size:23px!important}
+.hero-copy{padding-top:4px!important;padding-bottom:44px!important}
+.hero-copy>div{gap:16px!important}
+.hero h1{font-size:44px!important}
+.hero-copy p{font-size:16px!important}
+.sec{padding-top:52px!important;padding-bottom:52px!important;gap:28px!important}
+.dropgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 12px!important}
+.card{padding:0 2px 14px!important;gap:8px!important}
+.card .nm{font-size:14px!important}.card .sub{font-size:13px!important}
+.specs{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.float-img{aspect-ratio:4/3!important}
+.reel{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.reel figure:first-child{grid-column:1/-1}
+.crew{aspect-ratio:1/1!important;min-height:0!important}.cw1{left:-5%!important;width:34%!important}.cw2{left:17%!important;width:48%!important}.cw3{left:46%!important;width:40%!important}.cw4{left:72%!important;width:32%!important}.cw-cross{left:58%!important;top:2%!important;width:40%!important}.cw-heart{left:78%!important;top:56%!important;width:18%!important}.cw-star{left:6%!important;top:62%!important;width:11%!important}
+.join-form{margin-top:-28px!important}
+}
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.crew{position:relative;overflow:hidden;aspect-ratio:21/9;min-height:420px}.crew-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cw{position:absolute;top:0;height:auto;max-width:none;pointer-events:none;transform-origin:50% 0;animation:sway 6s ease-in-out infinite}
+.cw1{left:7%;width:19%;filter:blur(1.6px) brightness(.78);animation-duration:7.4s;animation-delay:-2s}.cw2{left:26%;width:27%;animation-duration:6.2s}
+.cw3{left:50%;width:23%;filter:blur(.4px);animation-duration:6.8s;animation-delay:-3.1s}.cw4{left:71%;width:18%;filter:blur(1.8px) brightness(.75);animation-duration:7.9s;animation-delay:-4.4s}
+.cw-cross{left:80%;top:4%;width:15%;filter:blur(3px);opacity:.7;animation:fl 11s ease-in-out infinite}.cw-heart{left:86%;top:50%;width:8%;animation:fl 7s ease-in-out -2s infinite}.cw-star{left:6%;top:58%;width:5%;filter:blur(1px);animation:fl2 9s ease-in-out -4s infinite}
+@keyframes rv{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){@media (prefers-reduced-motion:no-preference){
+.hero-copy>div>*,.sec h2,.sec p,.sec>div>div>span:first-child,.dropgrid>a,.reel figure,#join form>*{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}
+}}
+.reel figure{margin:0;display:flex;flex-direction:column;gap:10px;min-width:0}
+.reel img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#050506}
+.reel figcaption{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8E8E94}
+.bp-m{display:none}
+@media (max-width:700px){.bp-d{display:none}.bp-m{display:block}}
+.card{outline:1px solid transparent;transition:outline-color .3s ease}
+.card:hover,.card:focus-visible{outline-color:rgba(228,228,230,.38)}
+.card .alt{opacity:0;transition:opacity .45s ease}
+.card .main{transition:opacity .45s ease}
+.card:hover .alt,.card:focus-visible .alt{opacity:1}
+.card:hover .main,.card:focus-visible .main{opacity:0}
+.sway{transform-origin:50% 0;animation:sway 5.2s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(1.8deg)}50%{transform:rotate(-1.8deg)}}
+.ldr{position:fixed;inset:0;z-index:60;background:#0B0B0C;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:ldr 1.7s ease forwards}.ldr-m{animation:ldrm 1.7s ease forwards}.ldr-h{animation:ldrh .9s ease .2s both}.ldr-b{transform-origin:left;animation:ldrb 1s ease both}
+@keyframes ldr{0%,64%{opacity:1}100%{opacity:0;visibility:hidden}}@keyframes ldrm{0%{opacity:0;transform:translateY(8px)}22%,64%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px)}}@keyframes ldrh{from{fill:#2E2F33}to{fill:#C8102E}}@keyframes ldrb{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.bpL{animation:bpL 5s ease-in-out infinite}.bpD{animation:bpD 5s ease-in-out infinite}.bpC{animation:bpC 5s ease-out infinite;transform-box:fill-box;transform-origin:center}.bpF{stroke-dasharray:190;animation:bpF 5s linear infinite}
+@keyframes bpL{0%{transform:translateX(20px);opacity:0}6%{opacity:1}38%{transform:translateX(4.4px)}50%{transform:translateX(2.4px)}58%,88%{transform:translateX(0);opacity:1}100%{transform:translateX(0);opacity:0}}
+@keyframes bpD{0%{transform:translate(67px,0);opacity:0}6%{opacity:1}38%{transform:translate(28px,0)}50%{transform:translate(14px,-2px)}58%,88%{transform:translate(0,-2px);opacity:1}100%{transform:translate(0,-2px);opacity:0}}
+@keyframes bpC{0%,56%{opacity:0;transform:scale(.6)}60%{opacity:1;transform:scale(1.15)}68%,86%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}@keyframes bpF{0%{stroke-dashoffset:190}58%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.hb{position:relative;overflow:hidden;background:#0B0B0C;min-height:56.25vw}
+.hb-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%;display:block}
+.hb-t{position:relative;max-width:1320px;margin:0 auto;padding:96px max(4vw,16px);box-sizing:border-box;min-height:inherit;display:flex;align-items:center}
+.rw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#0B0B0C;min-height:min(62.5vw,960px)}
+.rw-img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:960px){.hb{min-height:0;display:flex;flex-direction:column}.hb-v{position:relative;height:auto;aspect-ratio:4/5;object-position:83% 50%}.hb-t{min-height:0;order:-1;width:100%;padding-bottom:40px!important}.rw{grid-template-columns:minmax(0,1fr);min-height:0}.rw-img{aspect-ratio:4/5;height:auto;order:-1}.rw-t{justify-content:flex-start!important}}
+@media (prefers-reduced-motion:reduce){.st-liba,.st-cross,.st-heart,.st-star,.st-mark,.cw,.cw-cross,.cw-heart,.cw-star{animation:none}.sway{animation:none}.card .alt,.card .main{transition:none}.bpL,.bpD,.bpC,.bpF,.ldr-m,.ldr-h,.ldr-b{animation:none}.ldr{animation-duration:.5s}}
+</style>
+</style>
+</head>
+<body>
+
+<div class="grain" style="background-color: #0B0B0C; color: #E4E4E6; font-family: Archivo, 'Arial Black', Arial, sans-serif; min-height: 100%">
+<div class="ldr" aria-hidden="true"><div class="ldr-m" style="display: flex; flex-direction: column; align-items: center; gap: 20px"><svg width="160" height="87" viewBox="0 0 70 38"><path class="ldr-h" fill="#2E2F33" d="M45.8 23.1 45.6 22.9 42.3 19.6 41.8 18.9 41.5 18.0 41.6 17.2 41.9 16.4 42.4 15.7 43.1 15.3 44.0 15.1 44.8 15.2 45.6 15.5 46.0 15.8 46.7 15.3 47.5 15.1 48.4 15.1 49.2 15.4 49.9 16.0 50.3 16.7 50.5 17.6 50.4 18.4 50.0 19.2 49.7 19.6 46.4 22.9 46.0 23.1Z"/><path fill="#E4E4E6" fill-rule="evenodd" d="M14.6 36.4 14.8 36.1 15.2 36.1 15.4 36.4 16.3 38.0 22.2 38.0 23.5 34.6 23.8 34.4 24.2 34.4 24.5 34.7 25.8 38.0 39.5 38.0 40.1 38.0 40.7 37.9 41.3 37.8 41.9 37.6 42.5 37.3 43.0 37.1 43.5 36.7 44.0 36.3 44.5 35.9 45.1 35.8 45.5 34.6 45.8 34.4 46.2 34.4 46.5 34.7 47.8 38.0 53.9 38.0 54.0 37.9 54.0 30.0 54.2 29.1 54.6 28.4 55.3 27.8 56.1 27.5 56.5 27.5 59.7 27.5 60.6 27.8 61.3 28.3 61.8 29.0 62.0 29.8 62.0 30.0 62.0 37.9 62.1 38.0 66.0 38.0 66.7 37.9 67.4 37.8 68.0 37.5 68.6 37.0 69.1 36.6 69.5 36.0 69.8 35.3 69.9 34.7 70.0 34.0 70.0 4.0 69.9 3.3 69.8 2.6 69.5 2.0 69.0 1.4 68.6 0.9 68.0 0.5 67.3 0.2 66.7 0.1 66.0 0.0 56.0 0.0 45.0 11.0 45.0 3.3 44.5 3.2 44.2 2.9 43.8 2.5 43.4 2.0 43.0 1.6 42.5 1.3 42.0 0.9 41.4 0.6 40.9 0.4 40.3 0.2 39.7 0.1 39.1 0.0 38.5 0.0 26.2 0.0 24.5 4.4 24.2 4.6 23.8 4.6 23.5 4.3 22.0 0.5 21.3 0.2 20.7 0.1 20.0 0.0 19.0 0.0 15.0 4.0 15.0 28.5 14.9 29.0 14.5 29.4 14.0 29.5 10.0 29.5 9.5 29.4 9.1 29.0 9.0 28.5 9.0 4.0 8.9 3.3 8.8 2.6 8.5 2.0 8.0 1.4 7.6 0.9 7.0 0.5 6.3 0.2 5.7 0.1 5.0 0.0 4.0 0.0 0.0 4.0 0.0 34.0 0.1 34.7 0.2 35.4 0.5 36.0 1.0 36.6 1.4 37.1 2.0 37.5 2.7 37.8 3.3 37.9 4.0 38.0 13.7 38.0ZM34.0 14.0 33.2 13.9 32.5 13.6 31.8 13.1 31.4 12.5 31.1 11.7 31.0 11.0 31.1 10.2 31.4 9.5 31.9 8.8 32.5 8.4 33.3 8.1 34.0 8.0 37.0 8.0 37.8 8.1 38.5 8.4 39.2 8.9 39.6 9.5 39.9 10.3 40.0 11.0 39.9 11.8 39.6 12.5 39.1 13.2 38.5 13.6 37.7 13.9 37.0 14.0 34.0 14.0ZM56.7 19.0 55.8 18.8 55.0 18.3 54.3 17.6 54.0 16.7 54.1 15.7 54.4 14.8 55.0 14.1 55.9 13.7 56.8 13.5 59.5 13.5 60.5 13.8 61.2 14.3 61.8 15.1 62.0 16.1 61.9 17.0 61.5 17.9 60.8 18.5 59.9 18.9 59.2 19.0 56.8 19.0ZM45.8 23.1 45.6 22.9 42.3 19.6 41.8 18.9 41.5 18.0 41.6 17.2 41.9 16.4 42.4 15.7 43.1 15.3 44.0 15.1 44.8 15.2 45.6 15.5 46.0 15.8 46.7 15.3 47.5 15.1 48.4 15.1 49.2 15.4 49.9 16.0 50.3 16.7 50.5 17.6 50.4 18.4 50.0 19.2 49.7 19.6 46.4 22.9 46.0 23.1ZM33.7 30.0 32.8 29.8 32.0 29.3 31.3 28.6 31.0 27.7 31.1 26.7 31.4 25.8 32.0 25.1 32.9 24.7 33.8 24.5 38.3 24.5 39.2 24.7 40.0 25.2 40.7 25.9 41.0 26.8 40.9 27.8 40.6 28.7 40.0 29.4 39.1 29.8 38.2 30.0 33.8 30.0Z"/></svg><div style="width: 160px; height: 2px; background: #2E2F33"><div class="ldr-b" style="height: 2px; background: #C8102E"></div></div></div></div>
+
+<div style="background: #C8102E; color: #FFFFFF; text-align: center; padding: 8px 16px; font-size: 12px; font-weight: 800; font-style: italic; letter-spacing: 0.08em; text-transform: uppercase">Drop 001 · Designed in Malta · <span class="tb-l">Sold to adults</span><span class="tb-s" style="display: none">Adults</span> 18+</div>
+
+<header class="hdr" style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 22px max(4vw, 16px)">
+<span aria-hidden="true"></span>
+<a href="#top" class="logo" aria-label="LIBA home" style="display: block; color: #E4E4E6"><svg width="104" height="57" viewBox="0 0 70 38" role="img" aria-label="LIBA"><path fill="#C8102E" d="M45.8 23.1 45.6 22.9 42.3 19.6 41.8 18.9 41.5 18.0 41.6 17.2 41.9 16.4 42.4 15.7 43.1 15.3 44.0 15.1 44.8 15.2 45.6 15.5 46.0 15.8 46.7 15.3 47.5 15.1 48.4 15.1 49.2 15.4 49.9 16.0 50.3 16.7 50.5 17.6 50.4 18.4 50.0 19.2 49.7 19.6 46.4 22.9 46.0 23.1Z"/><path fill="currentColor" fill-rule="evenodd" d="M14.6 36.4 14.8 36.1 15.2 36.1 15.4 36.4 16.3 38.0 22.2 38.0 23.5 34.6 23.8 34.4 24.2 34.4 24.5 34.7 25.8 38.0 39.5 38.0 40.1 38.0 40.7 37.9 41.3 37.8 41.9 37.6 42.5 37.3 43.0 37.1 43.5 36.7 44.0 36.3 44.5 35.9 45.1 35.8 45.5 34.6 45.8 34.4 46.2 34.4 46.5 34.7 47.8 38.0 53.9 38.0 54.0 37.9 54.0 30.0 54.2 29.1 54.6 28.4 55.3 27.8 56.1 27.5 56.5 27.5 59.7 27.5 60.6 27.8 61.3 28.3 61.8 29.0 62.0 29.8 62.0 30.0 62.0 37.9 62.1 38.0 66.0 38.0 66.7 37.9 67.4 37.8 68.0 37.5 68.6 37.0 69.1 36.6 69.5 36.0 69.8 35.3 69.9 34.7 70.0 34.0 70.0 4.0 69.9 3.3 69.8 2.6 69.5 2.0 69.0 1.4 68.6 0.9 68.0 0.5 67.3 0.2 66.7 0.1 66.0 0.0 56.0 0.0 45.0 11.0 45.0 3.3 44.5 3.2 44.2 2.9 43.8 2.5 43.4 2.0 43.0 1.6 42.5 1.3 42.0 0.9 41.4 0.6 40.9 0.4 40.3 0.2 39.7 0.1 39.1 0.0 38.5 0.0 26.2 0.0 24.5 4.4 24.2 4.6 23.8 4.6 23.5 4.3 22.0 0.5 21.3 0.2 20.7 0.1 20.0 0.0 19.0 0.0 15.0 4.0 15.0 28.5 14.9 29.0 14.5 29.4 14.0 29.5 10.0 29.5 9.5 29.4 9.1 29.0 9.0 28.5 9.0 4.0 8.9 3.3 8.8 2.6 8.5 2.0 8.0 1.4 7.6 0.9 7.0 0.5 6.3 0.2 5.7 0.1 5.0 0.0 4.0 0.0 0.0 4.0 0.0 34.0 0.1 34.7 0.2 35.4 0.5 36.0 1.0 36.6 1.4 37.1 2.0 37.5 2.7 37.8 3.3 37.9 4.0 38.0 13.7 38.0ZM34.0 14.0 33.2 13.9 32.5 13.6 31.8 13.1 31.4 12.5 31.1 11.7 31.0 11.0 31.1 10.2 31.4 9.5 31.9 8.8 32.5 8.4 33.3 8.1 34.0 8.0 37.0 8.0 37.8 8.1 38.5 8.4 39.2 8.9 39.6 9.5 39.9 10.3 40.0 11.0 39.9 11.8 39.6 12.5 39.1 13.2 38.5 13.6 37.7 13.9 37.0 14.0 34.0 14.0ZM56.7 19.0 55.8 18.8 55.0 18.3 54.3 17.6 54.0 16.7 54.1 15.7 54.4 14.8 55.0 14.1 55.9 13.7 56.8 13.5 59.5 13.5 60.5 13.8 61.2 14.3 61.8 15.1 62.0 16.1 61.9 17.0 61.5 17.9 60.8 18.5 59.9 18.9 59.2 19.0 56.8 19.0ZM45.8 23.1 45.6 22.9 42.3 19.6 41.8 18.9 41.5 18.0 41.6 17.2 41.9 16.4 42.4 15.7 43.1 15.3 44.0 15.1 44.8 15.2 45.6 15.5 46.0 15.8 46.7 15.3 47.5 15.1 48.4 15.1 49.2 15.4 49.9 16.0 50.3 16.7 50.5 17.6 50.4 18.4 50.0 19.2 49.7 19.6 46.4 22.9 46.0 23.1ZM33.7 30.0 32.8 29.8 32.0 29.3 31.3 28.6 31.0 27.7 31.1 26.7 31.4 25.8 32.0 25.1 32.9 24.7 33.8 24.5 38.3 24.5 39.2 24.7 40.0 25.2 40.7 25.9 41.0 26.8 40.9 27.8 40.6 28.7 40.0 29.4 39.1 29.8 38.2 30.0 33.8 30.0Z"/></svg></a>
+<span aria-hidden="true"></span>
+</header>
+
+<section id="top" class="hero">
+<div class="stage" role="img" aria-label="A red LIBA holder with a black maxi lighter inside, swinging on a chrome chain, with a chrome Maltese cross, a red glass heart and a chrome star floating around it">
+<img class="st-bg" src="/assets/stage-bg.f45cd67e.jpg" alt="">
+<svg class="st-mark" viewBox="-1 -1 72 40" aria-hidden="true"><path fill="none" stroke="#E4E4E6" stroke-width="0.12" fill-rule="evenodd" d="M14.6 36.4 14.8 36.1 15.2 36.1 15.4 36.4 16.3 38.0 22.2 38.0 23.5 34.6 23.8 34.4 24.2 34.4 24.5 34.7 25.8 38.0 39.5 38.0 40.1 38.0 40.7 37.9 41.3 37.8 41.9 37.6 42.5 37.3 43.0 37.1 43.5 36.7 44.0 36.3 44.5 35.9 45.1 35.8 45.5 34.6 45.8 34.4 46.2 34.4 46.5 34.7 47.8 38.0 53.9 38.0 54.0 37.9 54.0 30.0 54.2 29.1 54.6 28.4 55.3 27.8 56.1 27.5 56.5 27.5 59.7 27.5 60.6 27.8 61.3 28.3 61.8 29.0 62.0 29.8 62.0 30.0 62.0 37.9 62.1 38.0 66.0 38.0 66.7 37.9 67.4 37.8 68.0 37.5 68.6 37.0 69.1 36.6 69.5 36.0 69.8 35.3 69.9 34.7 70.0 34.0 70.0 4.0 69.9 3.3 69.8 2.6 69.5 2.0 69.0 1.4 68.6 0.9 68.0 0.5 67.3 0.2 66.7 0.1 66.0 0.0 56.0 0.0 45.0 11.0 45.0 3.3 44.5 3.2 44.2 2.9 43.8 2.5 43.4 2.0 43.0 1.6 42.5 1.3 42.0 0.9 41.4 0.6 40.9 0.4 40.3 0.2 39.7 0.1 39.1 0.0 38.5 0.0 26.2 0.0 24.5 4.4 24.2 4.6 23.8 4.6 23.5 4.3 22.0 0.5 21.3 0.2 20.7 0.1 20.0 0.0 19.0 0.0 15.0 4.0 15.0 28.5 14.9 29.0 14.5 29.4 14.0 29.5 10.0 29.5 9.5 29.4 9.1 29.0 9.0 28.5 9.0 4.0 8.9 3.3 8.8 2.6 8.5 2.0 8.0 1.4 7.6 0.9 7.0 0.5 6.3 0.2 5.7 0.1 5.0 0.0 4.0 0.0 0.0 4.0 0.0 34.0 0.1 34.7 0.2 35.4 0.5 36.0 1.0 36.6 1.4 37.1 2.0 37.5 2.7 37.8 3.3 37.9 4.0 38.0 13.7 38.0ZM34.0 14.0 33.2 13.9 32.5 13.6 31.8 13.1 31.4 12.5 31.1 11.7 31.0 11.0 31.1 10.2 31.4 9.5 31.9 8.8 32.5 8.4 33.3 8.1 34.0 8.0 37.0 8.0 37.8 8.1 38.5 8.4 39.2 8.9 39.6 9.5 39.9 10.3 40.0 11.0 39.9 11.8 39.6 12.5 39.1 13.2 38.5 13.6 37.7 13.9 37.0 14.0 34.0 14.0ZM56.7 19.0 55.8 18.8 55.0 18.3 54.3 17.6 54.0 16.7 54.1 15.7 54.4 14.8 55.0 14.1 55.9 13.7 56.8 13.5 59.5 13.5 60.5 13.8 61.2 14.3 61.8 15.1 62.0 16.1 61.9 17.0 61.5 17.9 60.8 18.5 59.9 18.9 59.2 19.0 56.8 19.0ZM45.8 23.1 45.6 22.9 42.3 19.6 41.8 18.9 41.5 18.0 41.6 17.2 41.9 16.4 42.4 15.7 43.1 15.3 44.0 15.1 44.8 15.2 45.6 15.5 46.0 15.8 46.7 15.3 47.5 15.1 48.4 15.1 49.2 15.4 49.9 16.0 50.3 16.7 50.5 17.6 50.4 18.4 50.0 19.2 49.7 19.6 46.4 22.9 46.0 23.1ZM33.7 30.0 32.8 29.8 32.0 29.3 31.3 28.6 31.0 27.7 31.1 26.7 31.4 25.8 32.0 25.1 32.9 24.7 33.8 24.5 38.3 24.5 39.2 24.7 40.0 25.2 40.7 25.9 41.0 26.8 40.9 27.8 40.6 28.7 40.0 29.4 39.1 29.8 38.2 30.0 33.8 30.0Z"/></svg>
+<img class="st-l st-cross" src="/assets/sigil-cross.4d9907ca.webp" alt="">
+<img class="st-l st-liba" src="/assets/hero-liba.13c0fa63.webp" alt="">
+<img class="st-l st-star" src="/assets/sigil-star.cadc3fb5.webp" alt="">
+<img class="st-l st-heart" src="/assets/sigil-heart.ac5e306b.webp" alt="">
+</div>
+<div class="hero-copy" style="position: relative; width: 100%; max-width: 1320px; margin: 0 auto; padding: 48px max(4vw, 16px); box-sizing: border-box">
+<div style="max-width: 560px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start">
+<span style="background: #C8102E; color: #FFFFFF; font-size: 13px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 4px 10px; text-transform: uppercase">Drop 001</span>
+<h1 style="margin: 0; font-size: clamp(46px, 6vw, 92px); line-height: 0.92; font-weight: 900; font-stretch: 125%; letter-spacing: -0.02em; text-transform: uppercase; color: #F2F2F4">Your<br>favourite<br>word.</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #B9B9BF; max-width: 460px">Now you can carry it. Four letters, four colours, one click. Designed in Malta.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#join" class="cta" style="background: #D9D9DC; color: #0B0B0C; text-decoration: none; font-weight: 900; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; padding: 15px 26px">Join the loop</a>
+<a href="#drop" class="cta" style="border: 2px solid #D9D9DC; color: #E4E4E6; text-decoration: none; font-weight: 900; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; padding: 13px 24px">See the four</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="drop" class="sec" style="max-width: 1320px; margin: 0 auto; padding: 96px max(4vw, 16px) 72px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 40px">
+<h2 style="margin: 0; font-size: 34px; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.01em">Drop 001</h2>
+<p style="margin: 0; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #8E8E94">Four colours · Fits maxi lighters · Lighter not included</p>
+</div>
+<div class="dropgrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 40px 28px">
+<a class="card" href="/liba?c=iswed" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
+<div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
+<img class="main sway" src="/assets/card-sewda.120a7254.webp" alt="LIBA Sewda, black, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: 0s">
+<img class="alt" src="/assets/card-sewda-alt.da3ced71.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+</div>
+<span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
+<span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Sewda</span>
+<span class="sub" style="font-size: 14px; color: #8E8E94">Black · shown with a black maxi lighter</span>
+<span style="font-size: 16px; font-weight: 800">€9.99</span>
+</a>
+<a class="card" href="/liba?c=ahmar" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
+<div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
+<img class="main sway" src="/assets/card-hamra.fdccce81.webp" alt="LIBA Ħamra, red, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -1.3s">
+<img class="alt" src="/assets/card-hamra-alt.b442f574.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+</div>
+<span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
+<span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Ħamra</span>
+<span class="sub" style="font-size: 14px; color: #8E8E94">Red · shown with a black maxi lighter</span>
+<span style="font-size: 16px; font-weight: 800">€9.99</span>
+</a>
+<a class="card" href="/liba?c=abjad" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
+<div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
+<img class="main sway" src="/assets/card-bajda.fea5d01e.webp" alt="LIBA Bajda, white, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -2.6s">
+<img class="alt" src="/assets/card-bajda-alt.23e23e37.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+</div>
+<span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
+<span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Bajda</span>
+<span class="sub" style="font-size: 14px; color: #8E8E94">White · shown with a black maxi lighter</span>
+<span style="font-size: 16px; font-weight: 800">€9.99</span>
+</a>
+<a class="card" href="/liba?c=blu" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
+<div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
+<img class="main sway" src="/assets/card-blu.93221ba0.webp" alt="LIBA Blu, blue, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -3.9s">
+<img class="alt" src="/assets/card-blu-alt.2be6885a.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+</div>
+<span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
+<span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Blu</span>
+<span class="sub" style="font-size: 14px; color: #8E8E94">Blue · shown with a black maxi lighter</span>
+<span style="font-size: 16px; font-weight: 800">€9.99</span>
+</a>
+</div>
+</section>
+
+
+
+<section class="hb">
+<video class="hb-v" src="/assets/heart-loop.e863a06f.mp4" poster="/assets/heart-loop.abc0aeea.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="A white LIBA hanging on its chain. The lighter inside changes from red to blue to yellow to green, and the heart window and the glow behind it change colour with it."></video>
+<div class="hb-t sec"><div style="max-width: 500px; display: flex; flex-direction: column; gap: 20px">
+<span style="align-self: flex-start; background: #2E2F33; color: #E4E4E6; font-size: 12px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 9px; text-transform: uppercase">01 · The heart</span>
+<h2 style="margin: 0; font-size: clamp(36px, 4vw, 60px); line-height: 0.95; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.02em">The heart is a window.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B9B9BF; max-width: 480px">We cut a heart straight through the word, down to the lighter. Red lighter, red heart. Swap it out and the heart swaps too.</p>
+<p class="mani" style="margin: 8px 0 0; border-top: 1px solid #2E2F33; padding-top: 22px; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.08; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.01em; color: #E4E4E6">Lose your keys.<br>Lose your mind.<br><span style="color: #FF3B3F">Keep your word.</span></p>
+</div></div>
+</section>
+
+<section class="rw">
+<div class="rw-t sec" style="display: flex; align-items: center; justify-content: flex-end; padding: 96px max(5vw, 16px); box-sizing: border-box"><div style="max-width: 500px; width: 100%; display: flex; flex-direction: column; gap: 20px">
+<span style="align-self: flex-start; background: #2E2F33; color: #E4E4E6; font-size: 12px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 9px; text-transform: uppercase">02 · Designed in Malta</span>
+<h2 style="margin: 0; font-size: clamp(36px, 4vw, 60px); line-height: 0.95; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.02em">Red and white.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B9B9BF; max-width: 480px">From the island, for the island first. Red and white like the flag, and every colour named in Maltese. Bajda, red lighter, red heart: the one we'd carry.</p>
+</div></div>
+<video class="rw-img" src="/assets/malta-loop.1199c084.mp4" poster="/assets/malta-loop.a95606cd.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="A white LIBA hanging on a chrome chain against a deep red glow. A red lighter slides up into it and clicks home, the LIBA swings twice, then a flick lights a flame that curls up beside the lighter head before it goes out and the lighter slides back down."></video>
+</section>
+
+<section id="click" class="clk" aria-labelledby="click-h" style="background-color: #08080A; background-image: linear-gradient(rgba(228,228,230,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(228,228,230,0.045) 1px, transparent 1px); background-size: 28px 28px; color: #E4E4E6; border-top: 1px solid #1C1D20; border-bottom: 1px solid #1C1D20">
+<div class="sec" style="max-width: 1320px; margin: 0 auto; padding: 88px max(4vw, 16px); box-sizing: border-box; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px; min-width: 0">
+<span style="align-self: flex-start; background: #2E2F33; color: #E4E4E6; font-size: 12px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 9px; text-transform: uppercase">03 · Engineering</span>
+<h2 id="click-h" style="margin: 0; font-size: clamp(40px, 5vw, 72px); line-height: 0.92; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.02em">The click.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B9B9BF">The whole thing lives in the last millimetre. It slides in easy, pushes back once, then drops into place. You'll want to do it twice.</p>
+</div>
+<p style="margin: 0; max-width: 320px; font-size: 13px; font-weight: 700; font-stretch: 75%; letter-spacing: 0.1em; line-height: 1.6; text-transform: uppercase; color: #8E8E94">Drawn from the real model. Every number on this sheet is in the design file.</p>
+</div>
+<div class="bp-d" style="border: 1px solid rgba(228,228,230,0.35); background: rgba(5,5,6,0.55); padding: clamp(6px, 2vw, 22px)">
+<svg viewBox="0 4 260 100" role="img" aria-labelledby="bp-t bp-d" style="display: block; width: 100%; height: auto">
+<title id="bp-t">How the LIBA click works</title>
+<desc id="bp-d">Side view of LIBA with a lighter sliding into the channel from the A end. Two ridges sit 2.5 mm from the end wall at the L. Detail A at 8 to 1 shows the rounded base edge climbing a ridge that stands 0.55 mm proud of the wall and presses 0.25 mm into the lighter's path. A graph shows the push force rising as the edge climbs the ridges, then dropping away just before the base meets the end wall.</desc>
+<defs>
+<marker id="ar" viewBox="0 0 6 6" refX="5.6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.2" markerHeight="2.2" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#C9CDD4"/></marker>
+<pattern id="hatch" width="2.4" height="2.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.4" stroke="#C9CDD4" stroke-opacity="0.45" stroke-width="0.35"/></pattern>
+<clipPath id="dA"><circle cx="205" cy="58" r="42"/></clipPath>
+</defs>
+<g transform="translate(28 26) scale(1.3)" fill="none" stroke="#C9CDD4" stroke-linecap="round" stroke-linejoin="round">
+<g>
+<path stroke-width="0.32" fill="rgba(228,228,230,0.06)" fill-rule="evenodd" d="M14.6 36.4 15.0 36.1 15.3 36.2 15.4 36.4 16.3 38.0 22.2 38.0 23.5 34.6 23.8 34.4 24.2 34.4 24.5 34.7 25.8 38.0 39.5 38.0 40.1 38.0 41.3 37.8 42.5 37.3 43.5 36.7 44.5 35.9 45.1 35.8 45.5 34.6 45.8 34.4 46.2 34.4 46.5 34.7 47.8 38.0 53.9 38.0 54.0 37.9 54.0 30.0 54.3 28.9 54.9 28.1 55.9 27.6 56.5 27.5 59.8 27.5 60.8 27.9 61.6 28.6 62.0 29.6 62.0 30.0 62.0 37.9 62.1 38.0 66.0 38.0 67.1 37.9 68.0 37.5 68.8 36.8 69.5 36.0 69.9 35.0 70.0 34.0 70.0 4.0 69.9 2.9 69.5 2.0 68.8 1.2 68.0 0.5 67.0 0.1 66.0 0.0 56.0 0.0 45.0 11.0 45.0 3.3 44.5 3.2 44.2 2.9 43.4 2.0 42.5 1.3 41.4 0.6 40.3 0.2 39.1 0.0 38.5 0.0 26.2 0.0 24.5 4.4 24.2 4.6 23.8 4.6 23.5 4.3 22.0 0.5 21.0 0.1 20.0 0.0 19.0 0.0 15.0 4.0 15.0 28.5 14.9 29.0 14.5 29.4 14.0 29.5 10.0 29.5 9.5 29.4 9.1 29.0 9.0 28.5 9.0 4.0 8.9 2.9 8.5 2.0 7.8 1.2 7.0 0.5 6.0 0.1 5.0 0.0 4.0 0.0 2.0 2.0 -3.5 2.0 -4.1 2.0 -4.7 2.1 -5.2 2.3 -5.8 2.5 -6.3 2.7 -6.8 3.0 -7.3 3.4 -7.7 3.8 -8.1 4.2 -8.5 4.7 -8.8 5.2 -9.0 5.7 -9.2 6.3 -9.4 6.8 -9.5 7.4 -9.5 8.0 -9.5 8.6 -9.4 9.2 -9.2 9.7 -9.0 10.3 -8.8 10.8 -8.5 11.3 -8.1 11.8 -7.7 12.2 -7.3 12.6 -6.8 13.0 -6.3 13.3 -5.8 13.5 -5.2 13.7 -4.7 13.9 -4.1 14.0 -3.5 14.0 0.0 14.0 0.0 34.0 0.1 35.1 0.5 36.0 1.2 36.8 2.0 37.5 3.0 37.9 4.0 38.0 13.7 38.0ZM-3.9 11.2 -4.7 11.0 -5.4 10.5 -6.0 9.9 -6.5 9.2 -6.7 8.4 -6.7 7.6 -6.5 6.8 -6.0 6.1 -5.4 5.5 -4.7 5.0 -3.9 4.8 -3.1 4.8 -2.3 5.0 -1.6 5.5 -1.0 6.1 -0.5 6.8 -0.3 7.6 -0.3 8.4 -0.5 9.2 -1.0 9.9 -1.6 10.5 -2.3 11.0 -3.1 11.2 -3.5 11.2ZM34.0 14.0 32.9 13.8 32.0 13.3 31.4 12.5 31.0 11.5 31.1 10.4 31.4 9.5 32.1 8.7 33.0 8.2 34.0 8.0 37.3 8.0 38.3 8.3 39.2 8.9 39.7 9.8 40.0 10.8 39.9 11.8 39.4 12.8 38.7 13.5 37.7 13.9 37.0 14.0 34.0 14.0ZM56.7 19.0 55.8 18.8 54.8 18.2 54.2 17.1 54.0 16.0 54.4 14.8 55.2 14.0 56.3 13.5 56.8 13.5 59.5 13.5 60.7 13.9 61.5 14.7 62.0 15.8 61.9 17.0 61.3 18.0 60.4 18.8 59.4 19.0 56.8 19.0ZM45.8 23.1 45.6 22.9 42.1 19.4 41.6 18.5 41.5 17.5 41.8 16.5 42.4 15.7 43.3 15.2 44.3 15.1 45.3 15.4 46.0 15.8 46.9 15.3 47.9 15.1 48.9 15.3 49.7 15.9 50.3 16.7 50.5 17.7 50.3 18.7 49.7 19.6 46.4 22.9 46.0 23.1ZM33.7 30.0 32.8 29.8 31.8 29.2 31.2 28.1 31.0 27.0 31.4 25.8 32.2 25.0 33.3 24.5 33.8 24.5 38.3 24.5 39.2 24.7 40.2 25.3 40.8 26.4 41.0 27.5 40.6 28.7 39.8 29.5 38.7 30.0 38.2 30.0 33.8 30.0Z"/>
+<path d="M70 6.2 H3.5 V31.8 H70" stroke-width="0.2" stroke-dasharray="1.4 0.9" stroke-opacity="0.85"/>
+<path d="M-13 19 H96" stroke-width="0.14" stroke-dasharray="5 1.2 0.6 1.2" stroke-opacity="0.6"/>
+<g stroke-width="0.15">
+<path d="M-9.5 -1.2 V-7 M70 -1.2 V-7 M-11.5 0 H-17 M-11.5 38 H-17 M3.5 39.5 V47 M70 39.5 V47 M85.5 33 V47"/>
+<path d="M-9.5 -5 H70" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<path d="M-15 0 V38" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<path d="M3.5 45 H70" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<path d="M70 45 H85.5" marker-start="url(#ar)" marker-end="url(#ar)"/></g>
+<circle cx="6" cy="31.8" r="5" stroke-width="0.18" stroke-dasharray="1 0.7"/>
+</g>
+<circle cx="6" cy="6.2" r="0.7" fill="#E0161E" stroke="none"/>
+<circle cx="6" cy="31.8" r="0.7" fill="#E0161E" stroke="none"/>
+<g class="bpL" stroke-width="0.26">
+<path d="M72.5 6.5 H4.8 Q3.5 6.5 3.5 7.8 V30.2 Q3.5 31.5 4.8 31.5 H72.5 Z" fill="rgba(228,228,230,0.10)"/>
+<path d="M71.9 6.1 H79.3 A3 3 0 0 1 82.3 9.1 V20.3 L71.9 22.3 Z" fill="rgba(228,228,230,0.16)"/>
+<rect x="73.9" y="16.7" width="2.1" height="2.9" rx="0.35"/>
+<circle cx="80.9" cy="19" r="4.6" fill="#08080A"/>
+<circle cx="80.9" cy="19" r="4.1" stroke-dasharray="0.45 0.45" stroke-width="0.5" stroke-opacity="0.7"/>
+<circle cx="80.9" cy="19" r="1.05"/>
+<path d="M71.7 22.7 V31.1 H76.1 A1.5 1.5 0 0 0 77.6 29.6 L77.9 24 L76.9 22.7 Z" fill="rgba(255,59,59,0.25)" stroke="#FF5A5F"/>
+</g>
+<g class="bpC" stroke="#E0161E" stroke-width="0.45"><path d="M2.6 19 H-0.6 M2.9 16.2 L0.6 14.2 M2.9 21.8 L0.6 23.8"/></g>
+</g>
+<g font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="3.6" fill="#C9CDD4">
+<text x="67.3" y="17.6" text-anchor="middle">79.5</text>
+<text x="6.4" y="50.7" text-anchor="middle" transform="rotate(-90 6.4 50.7)">38</text>
+<text x="75.8" y="90.4" text-anchor="middle">66.5 OF LIGHTER COVERED</text>
+<text x="129.1" y="90.4" text-anchor="middle">15.5 CLEAR</text><text x="24" y="80.5">A</text>
+<text x="205" y="11.5" text-anchor="middle" font-size="4.4">DETAIL A · 8:1</text>
+</g>
+<path d="M30.6 72 V97 H178 L184 94.4" fill="none" stroke="#C9CDD4" stroke-width="0.3" stroke-dasharray="1.6 1"/>
+<circle cx="205" cy="58" r="42" fill="rgba(5,5,6,0.92)" stroke="#C9CDD4" stroke-width="0.45"/>
+<g clip-path="url(#dA)">
+<path d="M160 102 V14 H185 V70 H250 V102 Z" fill="url(#hatch)" stroke="#C9CDD4" stroke-width="0.4"/>
+<path d="M198.9 70 A6.4 6.4 0 0 1 211.1 70 Z" fill="url(#hatch)" stroke="#E0161E" stroke-width="0.6"/>
+<g class="bpD">
+<path d="M185 10 V57.2 Q186.5 63.5 189 64.8 Q193 67 197.8 67.6 H252 V10 Z" fill="rgba(228,228,230,0.10)" stroke="#C9CDD4" stroke-width="0.45"/>
+<text x="224" y="40" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="3.6" fill="#C9CDD4">LIGHTER BASE</text>
+</g>
+<g font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="2.9" fill="#C9CDD4" paint-order="stroke" stroke="#08080A" stroke-width="1.4">
+<text x="178" y="44" text-anchor="middle" transform="rotate(-90 178 44)">END WALL</text>
+<text x="205" y="82" text-anchor="middle">RIDGE, 0.55 PROUD OF THE WALL</text>
+<text x="205" y="88" text-anchor="middle">PRESSES 0.25 INTO THE LIGHTER</text>
+<text x="232" y="76" text-anchor="middle">0.3 GAP</text>
+</g>
+<g class="bpC"><text x="194" y="30" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="7" fill="#E0161E" paint-order="stroke" stroke="#08080A" stroke-width="1.6">CLICK</text></g>
+</g>
+</svg>
+</div>
+<div class="bp-m" style="border: 1px solid rgba(228,228,230,0.35); background: rgba(5,5,6,0.55); padding: 8px">
+<svg viewBox="-2 6 160 206" role="img" aria-label="How the LIBA click works: side view with the lighter sliding in from the A, and Detail A showing the base climbing a ridge and dropping onto the end wall" style="display: block; width: 100%; height: auto">
+<defs>
+<marker id="arm" viewBox="0 0 6 6" refX="5.6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.2" markerHeight="2.2" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#C9CDD4"/></marker>
+<pattern id="hatchm" width="2.4" height="2.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.4" stroke="#C9CDD4" stroke-opacity="0.45" stroke-width="0.35"/></pattern>
+<clipPath id="dAm"><circle cx="205" cy="58" r="42"/></clipPath>
+</defs>
+<g transform="translate(28 26) scale(1.3)" fill="none" stroke="#C9CDD4" stroke-linecap="round" stroke-linejoin="round">
+<g>
+<path stroke-width="0.32" fill="rgba(228,228,230,0.06)" fill-rule="evenodd" d="M14.6 36.4 15.0 36.1 15.3 36.2 15.4 36.4 16.3 38.0 22.2 38.0 23.5 34.6 23.8 34.4 24.2 34.4 24.5 34.7 25.8 38.0 39.5 38.0 40.1 38.0 41.3 37.8 42.5 37.3 43.5 36.7 44.5 35.9 45.1 35.8 45.5 34.6 45.8 34.4 46.2 34.4 46.5 34.7 47.8 38.0 53.9 38.0 54.0 37.9 54.0 30.0 54.3 28.9 54.9 28.1 55.9 27.6 56.5 27.5 59.8 27.5 60.8 27.9 61.6 28.6 62.0 29.6 62.0 30.0 62.0 37.9 62.1 38.0 66.0 38.0 67.1 37.9 68.0 37.5 68.8 36.8 69.5 36.0 69.9 35.0 70.0 34.0 70.0 4.0 69.9 2.9 69.5 2.0 68.8 1.2 68.0 0.5 67.0 0.1 66.0 0.0 56.0 0.0 45.0 11.0 45.0 3.3 44.5 3.2 44.2 2.9 43.4 2.0 42.5 1.3 41.4 0.6 40.3 0.2 39.1 0.0 38.5 0.0 26.2 0.0 24.5 4.4 24.2 4.6 23.8 4.6 23.5 4.3 22.0 0.5 21.0 0.1 20.0 0.0 19.0 0.0 15.0 4.0 15.0 28.5 14.9 29.0 14.5 29.4 14.0 29.5 10.0 29.5 9.5 29.4 9.1 29.0 9.0 28.5 9.0 4.0 8.9 2.9 8.5 2.0 7.8 1.2 7.0 0.5 6.0 0.1 5.0 0.0 4.0 0.0 2.0 2.0 -3.5 2.0 -4.1 2.0 -4.7 2.1 -5.2 2.3 -5.8 2.5 -6.3 2.7 -6.8 3.0 -7.3 3.4 -7.7 3.8 -8.1 4.2 -8.5 4.7 -8.8 5.2 -9.0 5.7 -9.2 6.3 -9.4 6.8 -9.5 7.4 -9.5 8.0 -9.5 8.6 -9.4 9.2 -9.2 9.7 -9.0 10.3 -8.8 10.8 -8.5 11.3 -8.1 11.8 -7.7 12.2 -7.3 12.6 -6.8 13.0 -6.3 13.3 -5.8 13.5 -5.2 13.7 -4.7 13.9 -4.1 14.0 -3.5 14.0 0.0 14.0 0.0 34.0 0.1 35.1 0.5 36.0 1.2 36.8 2.0 37.5 3.0 37.9 4.0 38.0 13.7 38.0ZM-3.9 11.2 -4.7 11.0 -5.4 10.5 -6.0 9.9 -6.5 9.2 -6.7 8.4 -6.7 7.6 -6.5 6.8 -6.0 6.1 -5.4 5.5 -4.7 5.0 -3.9 4.8 -3.1 4.8 -2.3 5.0 -1.6 5.5 -1.0 6.1 -0.5 6.8 -0.3 7.6 -0.3 8.4 -0.5 9.2 -1.0 9.9 -1.6 10.5 -2.3 11.0 -3.1 11.2 -3.5 11.2ZM34.0 14.0 32.9 13.8 32.0 13.3 31.4 12.5 31.0 11.5 31.1 10.4 31.4 9.5 32.1 8.7 33.0 8.2 34.0 8.0 37.3 8.0 38.3 8.3 39.2 8.9 39.7 9.8 40.0 10.8 39.9 11.8 39.4 12.8 38.7 13.5 37.7 13.9 37.0 14.0 34.0 14.0ZM56.7 19.0 55.8 18.8 54.8 18.2 54.2 17.1 54.0 16.0 54.4 14.8 55.2 14.0 56.3 13.5 56.8 13.5 59.5 13.5 60.7 13.9 61.5 14.7 62.0 15.8 61.9 17.0 61.3 18.0 60.4 18.8 59.4 19.0 56.8 19.0ZM45.8 23.1 45.6 22.9 42.1 19.4 41.6 18.5 41.5 17.5 41.8 16.5 42.4 15.7 43.3 15.2 44.3 15.1 45.3 15.4 46.0 15.8 46.9 15.3 47.9 15.1 48.9 15.3 49.7 15.9 50.3 16.7 50.5 17.7 50.3 18.7 49.7 19.6 46.4 22.9 46.0 23.1ZM33.7 30.0 32.8 29.8 31.8 29.2 31.2 28.1 31.0 27.0 31.4 25.8 32.2 25.0 33.3 24.5 33.8 24.5 38.3 24.5 39.2 24.7 40.2 25.3 40.8 26.4 41.0 27.5 40.6 28.7 39.8 29.5 38.7 30.0 38.2 30.0 33.8 30.0Z"/>
+<path d="M70 6.2 H3.5 V31.8 H70" stroke-width="0.2" stroke-dasharray="1.4 0.9" stroke-opacity="0.85"/>
+<path d="M-13 19 H96" stroke-width="0.14" stroke-dasharray="5 1.2 0.6 1.2" stroke-opacity="0.6"/>
+<g stroke-width="0.15">
+<path d="M-9.5 -1.2 V-7 M70 -1.2 V-7 M-11.5 0 H-17 M-11.5 38 H-17 M3.5 39.5 V47 M70 39.5 V47 M85.5 33 V47"/>
+<path d="M-9.5 -5 H70" marker-start="url(#arm)" marker-end="url(#arm)"/>
+<path d="M-15 0 V38" marker-start="url(#arm)" marker-end="url(#arm)"/>
+<path d="M3.5 45 H70" marker-start="url(#arm)" marker-end="url(#arm)"/>
+<path d="M70 45 H85.5" marker-start="url(#arm)" marker-end="url(#arm)"/></g>
+<circle cx="6" cy="31.8" r="5" stroke-width="0.18" stroke-dasharray="1 0.7"/>
+</g>
+<circle cx="6" cy="6.2" r="0.7" fill="#E0161E" stroke="none"/>
+<circle cx="6" cy="31.8" r="0.7" fill="#E0161E" stroke="none"/>
+<g class="bpL" stroke-width="0.26">
+<path d="M72.5 6.5 H4.8 Q3.5 6.5 3.5 7.8 V30.2 Q3.5 31.5 4.8 31.5 H72.5 Z" fill="rgba(228,228,230,0.10)"/>
+<path d="M71.9 6.1 H79.3 A3 3 0 0 1 82.3 9.1 V20.3 L71.9 22.3 Z" fill="rgba(228,228,230,0.16)"/>
+<rect x="73.9" y="16.7" width="2.1" height="2.9" rx="0.35"/>
+<circle cx="80.9" cy="19" r="4.6" fill="#08080A"/>
+<circle cx="80.9" cy="19" r="4.1" stroke-dasharray="0.45 0.45" stroke-width="0.5" stroke-opacity="0.7"/>
+<circle cx="80.9" cy="19" r="1.05"/>
+<path d="M71.7 22.7 V31.1 H76.1 A1.5 1.5 0 0 0 77.6 29.6 L77.9 24 L76.9 22.7 Z" fill="rgba(255,59,59,0.25)" stroke="#FF5A5F"/>
+</g>
+<g class="bpC" stroke="#E0161E" stroke-width="0.45"><path d="M2.6 19 H-0.6 M2.9 16.2 L0.6 14.2 M2.9 21.8 L0.6 23.8"/></g>
+</g>
+<g font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="5.2" fill="#C9CDD4">
+<text x="67.3" y="17.6" text-anchor="middle">79.5</text>
+<text x="7.2" y="50.7" text-anchor="middle" transform="rotate(-90 7.2 50.7)">38</text>
+<text x="75.8" y="92" text-anchor="middle">66.5 OF LIGHTER COVERED</text>
+<text x="133" y="92" text-anchor="middle">15.5 CLEAR</text><text x="24" y="80.5">A</text>
+</g>
+<path d="M30.6 72 V104 H48 L56 116" fill="none" stroke="#C9CDD4" stroke-width="0.3" stroke-dasharray="1.6 1"/>
+<g transform="translate(-127 106)">
+<text x="205" y="11.5" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="5.6" fill="#C9CDD4">DETAIL A · 8:1</text>
+<circle cx="205" cy="58" r="42" fill="rgba(5,5,6,0.92)" stroke="#C9CDD4" stroke-width="0.45"/>
+<g clip-path="url(#dAm)">
+<path d="M160 102 V14 H185 V70 H250 V102 Z" fill="url(#hatchm)" stroke="#C9CDD4" stroke-width="0.4"/>
+<path d="M198.9 70 A6.4 6.4 0 0 1 211.1 70 Z" fill="url(#hatchm)" stroke="#E0161E" stroke-width="0.6"/>
+<g class="bpD">
+<path d="M185 10 V57.2 Q186.5 63.5 189 64.8 Q193 67 197.8 67.6 H252 V10 Z" fill="rgba(228,228,230,0.10)" stroke="#C9CDD4" stroke-width="0.45"/>
+<text x="224" y="40" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="3.6" fill="#C9CDD4">LIGHTER BASE</text>
+</g>
+<g font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="4.1" fill="#C9CDD4" paint-order="stroke" stroke="#08080A" stroke-width="1.8">
+<text x="178" y="44" text-anchor="middle" transform="rotate(-90 178 44)">END WALL</text>
+<text x="205" y="83" text-anchor="middle">RIDGE 0.55 PROUD OF WALL</text>
+<text x="205" y="90" text-anchor="middle">PRESSES 0.25 INTO LIGHTER</text>
+<text x="231" y="76.5" text-anchor="middle">0.3 GAP</text>
+</g>
+<g class="bpC"><text x="194" y="30" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-stretch="75%" font-weight="600" letter-spacing="0.12" font-size="7" fill="#E0161E" paint-order="stroke" stroke="#08080A" stroke-width="1.6">CLICK</text></g>
+</g>
+</g>
+</svg>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #E0161E; padding-top: 18px"><span style="font-size: 13px; font-weight: 800; color: #FF5A5F; letter-spacing: 0.08em">01</span><span style="font-size: 22px; font-weight: 900; text-transform: uppercase">Slide in</span><span style="font-size: 16px; line-height: 1.55; color: #B9B9BF">Base first, from the A. It glides.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #E0161E; padding-top: 18px"><span style="font-size: 13px; font-weight: 800; color: #FF5A5F; letter-spacing: 0.08em">02</span><span style="font-size: 22px; font-weight: 900; text-transform: uppercase">Push</span><span style="font-size: 16px; line-height: 1.55; color: #B9B9BF">Two ridges inside the L push back, just enough to feel.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #E0161E; padding-top: 18px"><span style="font-size: 13px; font-weight: 800; color: #FF5A5F; letter-spacing: 0.08em">03</span><span style="font-size: 22px; font-weight: 900; text-transform: uppercase">Click</span><span style="font-size: 16px; line-height: 1.55; color: #B9B9BF">Over the ridges, it drops into place. That's the click.</span></div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #B9B9BF">Ridge height is tuned on prototypes before Drop 001 ships.</p>
+</div>
+</section>
+
+<section aria-label="The four colourways" style="position: relative; margin-top: 40px">
+<img src="/assets/four-colours.0a2a4199.jpg" alt="All four LIBA colourways hanging on chrome chains in the dark" class="float-img" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover">
+<div style="position: absolute; left: 0; right: 0; bottom: 5%; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 16px; text-align: center">
+<p style="margin: 0; font-size: clamp(26px, 3.6vw, 54px); line-height: 1; font-weight: 900; font-stretch: 125%; letter-spacing: -0.01em; text-transform: uppercase; color: #F2F2F4">Pick your colour. Find your people.</p>
+<p style="margin: 0; font-size: clamp(12px, 1.2vw, 16px); font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase; color: #B9B9BF">Sewda · Ħamra · Bajda · Blu</p>
+</div>
+</section>
+
+
+<section class="rw" aria-label="Next colour">
+<div class="rw-img" role="img" aria-label="A blurred glimpse of the next LIBA colour, with a question mark over it" style="position: relative; overflow: hidden; background: #0B0B0C">
+<img src="/assets/next.db417c0d.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: clamp(140px, 17vw, 280px); line-height: 1; font-weight: 900; font-stretch: 125%; color: #F2F2F4; text-shadow: 0 8px 48px rgba(0, 0, 0, 0.5)">?</span>
+</div>
+<div class="rw-t sec" style="display: flex; align-items: center; justify-content: flex-start; padding: 96px max(5vw, 16px); box-sizing: border-box"><div style="max-width: 500px; width: 100%; display: flex; flex-direction: column; gap: 20px">
+<span style="align-self: flex-start; background: #2E2F33; color: #E4E4E6; font-size: 12px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 9px; text-transform: uppercase">04 · Next</span>
+<h2 style="margin: 0; font-size: clamp(36px, 4vw, 60px); line-height: 0.95; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.02em">Colour five?</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B9B9BF; max-width: 460px">On the test bench, and not part of Drop 001. The loop sees it first.</p>
+<a href="#join" style="align-self: flex-start; color: #E4E4E6; font-size: 14px; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 6px; padding: 12px 0">Join the loop</a>
+</div></div>
+</section>
+
+<section id="join" style="position: relative; padding: 0 0 96px; box-sizing: border-box">
+<div class="crew" role="img" aria-label="All four LIBA colours hanging on chrome chains in the dark at different depths, with a chrome Maltese cross, a red glass heart and a chrome star floating around them">
+<img class="crew-bg" src="/assets/stage-bg.f45cd67e.jpg" alt="">
+<img class="cw cw1" src="/assets/card-sewda.120a7254.webp" alt="">
+<img class="cw cw4" src="/assets/card-blu.93221ba0.webp" alt="">
+<img class="st-l cw-cross" src="/assets/sigil-cross.4d9907ca.webp" alt="">
+<img class="cw cw3" src="/assets/card-bajda.fea5d01e.webp" alt="">
+<img class="cw cw2" src="/assets/card-hamra.fdccce81.webp" alt="">
+<img class="st-l cw-star" src="/assets/sigil-star.cadc3fb5.webp" alt="">
+<img class="st-l cw-heart" src="/assets/sigil-heart.ac5e306b.webp" alt="">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 24%; background: linear-gradient(to bottom, rgba(11,11,12,0), #0B0B0C)"></div>
+</div>
+<div class="join-form" style="position: relative; display: flex; justify-content: center; padding: 0 max(4vw, 16px); margin-top: -20px">
+<div style="width: 100%; max-width: 480px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0 0 6px; text-align: center; font-size: clamp(30px, 3.4vw, 46px); line-height: 1; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.01em">Join the loop.</h2>
+<p style="margin: 0 0 8px; text-align: center; font-size: 16px; line-height: 1.5; color: #B9B9BF">For the ones who keep their word. First word on drops, restocks and what's next.</p>
+<a href="https://www.instagram.com/liba.mt/" rel="noopener" style="display: block; text-align: center; background: #D9D9DC; color: #0B0B0C; text-decoration: none; font-weight: 900; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; padding: 16px">Follow @liba.mt</a>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #8E8E94; text-align: center">Drop 001 is announced on Instagram first.</p>
+<p style="margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: #E4E4E6; text-align: center">Carrying one? Tag @liba.mt and we'll send you stickers you can't buy.</p>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #2E2F33; padding: 28px max(4vw, 16px) 36px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px">
+<a href="https://www.instagram.com/liba.mt/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 14px; font-weight: 800"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>@liba.mt</a>
+<p style="flex-basis: 100%; margin: 0; font-size: 12px; line-height: 1.6; color: #8E8E94">© LIBA. Designed with love from 🇲🇹. Sold to adults 18+. Lighter not included. LIBA isn't affiliated with any lighter brand.</p>
+</footer>
+
+</div>
+</body>
+</html>
