@@ -119,7 +119,7 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 @keyframes mxk{0%{opacity:0}3.33%{opacity:1}14.44%{opacity:1}14.45%{opacity:0}100%{opacity:0}}
 @keyframes mx0{0%{opacity:1}14.44%{opacity:1}14.45%{opacity:0}96.66%{opacity:0}96.67%{opacity:1}100%{opacity:1}}
 @keyframes mx8{0%{opacity:1}3.33%{opacity:0}88.89%{opacity:0}92.22%{opacity:1}100%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.st-liba,.st-cross,.st-heart,.st-star,.st-mark,.cw,.cw-cross,.cw-heart,.cw-star{animation:none}.sway{animation:none}.card .alt,.card .main{transition:none}.bpL,.bpD,.bpC,.bpF,.ldr-m,.ldr-h,.ldr-b,.mx-f{animation:none}.ldr{animation-duration:.5s}}
+@media (prefers-reduced-motion:reduce){.st-liba,.st-cross,.st-heart,.st-star,.st-mark,.cw,.cw-cross,.cw-heart,.cw-star{animation:none}.sway{animation:none}.card .alt,.card .main{transition:none}.bpL,.bpD,.bpC,.bpF,.ldr-m,.ldr-h,.ldr-b{animation:none}.ldr{animation-duration:.5s}}
 :root{--wrap:1320px}
 @media (min-width:1800px){:root{--wrap:1560px}}
 @media (min-width:2400px){:root{--wrap:1840px}}
@@ -503,6 +503,28 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
       say("That didn't go through. Try again in a minute.", true);
     });
   });
+})();
+
+/* Keep the looping videos running for as long as the page is open: browsers can pause muted
+   autoplay video (tab hidden, power saving, scrolled away and back), so nudge them back on. */
+(function(){
+  var vs = [].slice.call(document.querySelectorAll('video[autoplay]'));
+  if (!vs.length) return;
+  function kick(){
+    if (document.hidden) return;
+    vs.forEach(function(v){
+      if (v.paused || v.ended){ v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+    });
+  }
+  vs.forEach(function(v){
+    v.loop = true;
+    v.addEventListener('ended', function(){ v.currentTime = 0; kick(); });
+  });
+  document.addEventListener('visibilitychange', kick);
+  window.addEventListener('pageshow', kick);
+  window.addEventListener('focus', kick);
+  setInterval(kick, 3000);
+  kick();
 })();
 
 </script>
