@@ -120,17 +120,24 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 @keyframes mx0{0%{opacity:1}14.44%{opacity:1}14.45%{opacity:0}96.66%{opacity:0}96.67%{opacity:1}100%{opacity:1}}
 @keyframes mx8{0%{opacity:1}3.33%{opacity:0}88.89%{opacity:0}92.22%{opacity:1}100%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.st-liba,.st-cross,.st-heart,.st-star,.st-mark,.cw,.cw-cross,.cw-heart,.cw-star{animation:none}.sway{animation:none}.card .alt,.card .main{transition:none}.bpL,.bpD,.bpC,.bpF,.ldr-m,.ldr-h,.ldr-b{animation:none}.ldr{animation-duration:.5s}}
-.blv{position:relative;overflow:hidden;padding:120px max(5vw,20px) 100px;box-sizing:border-box;text-align:center;background:radial-gradient(ellipse 62% 58% at 50% 54%,rgba(200,16,46,.17),rgba(200,16,46,.05) 55%,rgba(11,11,12,0) 78%)}
-.blv::before{content:"";position:absolute;inset:0;background:url(/assets/grain.b91d80ed.png) 0 0/256px 256px;opacity:.55;pointer-events:none}
-.blv-in{position:relative;max-width:860px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:30px}
-.blv h2{margin:0;font-size:clamp(46px,6vw,92px);line-height:.92;font-weight:900;font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase;color:#F2F2F4;background:linear-gradient(180deg,#FFFFFF 0%,#E4E4E6 46%,#9EA3B0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.blv{position:relative}
+.blv-pin{position:relative;overflow:clip;padding:120px max(5vw,20px) 100px;box-sizing:border-box;text-align:center}
+.blv-pin::before{content:"";position:absolute;inset:0;background:url(/assets/grain.b91d80ed.png) 0 0/256px 256px;opacity:.55;pointer-events:none}
+.blv-pin::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 62% 58% at 50% 54%,rgba(200,16,46,.2),rgba(200,16,46,.06) 55%,rgba(11,11,12,0) 78%);opacity:var(--g,1);pointer-events:none}
+.blv.blv-on{height:240vh;height:240svh}
+.blv-on .blv-pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;justify-content:center;padding-top:0;padding-bottom:0}
+.blv-in{position:relative;z-index:1;max-width:860px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:30px}
+.blv h2{margin:0;font-size:clamp(46px,6vw,92px);line-height:.92;font-weight:900;font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase;color:#F2F2F4}
+.blv h2 .w{display:inline-block;background:linear-gradient(180deg,#FFFFFF 0%,#E4E4E6 46%,#9EA3B0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;will-change:opacity,transform}
 .blv-b{margin:0;max-width:30em;font-size:clamp(19px,1.9vw,26px);line-height:1.5;color:#B9B9BF;text-wrap:balance}
 .blv-b strong{font-weight:700;color:#F2F2F4}
 .blv-m{margin:6px 0 0;font-size:clamp(22px,2.4vw,34px);line-height:1.08;font-weight:900;font-stretch:125%;letter-spacing:-.01em;text-transform:uppercase;color:#FF3B3F}
+.blv-m .w{white-space:nowrap}
 .blv-s{margin:0;font-size:12px;line-height:1.5;letter-spacing:.04em;color:#8E8E94;text-wrap:balance}
 .blv-s a{color:#8E8E94;text-underline-offset:3px;text-decoration-color:rgba(142,142,148,.5)}.blv-s a:hover{color:#E4E4E6}
-@media (max-width:820px){.blv{padding:76px 22px 64px!important}.blv-in{gap:22px}.blv h2{font-size:44px}}
-@media (min-width:1800px){.blv.sec h2{font-size:clamp(92px,5.4vw,120px)!important}.blv-in{max-width:1080px}.blv-b{font-size:29px}.blv-m{font-size:40px}.blv-s{font-size:13px}}
+@media (max-width:820px){.blv-pin{padding:76px 22px 64px}.blv-on .blv-pin{padding:0 22px}.blv-in{gap:22px}.blv h2{font-size:44px}}
+@media (max-height:540px){.blv.blv-on{height:auto}.blv-on .blv-pin{position:relative;height:auto;padding:64px 22px}}
+@media (min-width:1800px){.blv h2{font-size:clamp(92px,5.4vw,120px)}.blv-in{max-width:1080px}.blv-b{font-size:29px}.blv-m{font-size:40px}.blv-s{font-size:13px}}
 :root{--wrap:1320px}
 @media (min-width:1800px){:root{--wrap:1560px}}
 @media (min-width:2400px){:root{--wrap:1840px}}
@@ -200,12 +207,14 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 </div>
 </section>
 
-<section id="believe" class="blv sec" aria-labelledby="blv-h">
+<section id="believe" class="blv" aria-labelledby="blv-h">
+<div class="blv-pin">
 <div class="blv-in">
-<h2 id="blv-h">We believe.</h2>
+<h2 id="blv-h"><span class="w">We</span> <span class="w">believe.</span></h2>
 <p class="blv-b">Maltese is ours. <strong>Nearly 1 in 4 Maltese kids under ten now name English as their first language.</strong> We believe Maltese belongs in youth culture: on the street, in the music, in the group chat, on what you carry.</p>
 <p class="blv-m" lang="mt">Kelma b’kelma, inżommuh ħaj.</p>
 <p class="blv-s">Source: <a href="https://nso.gov.mt/themes_publications/census-of-population-and-housing-2021-final-report-health-education-employment-and-other-characteristics/" target="_blank" rel="noopener">Census of Population and Housing 2021, NSO Malta</a></p>
+</div>
 </div>
 </section>
 
@@ -545,6 +554,75 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
   window.addEventListener('focus', kick);
   setInterval(kick, 3000);
   kick();
+})();
+
+/* We believe: the statement is written in as you scroll. The section pins for a moment;
+   the heading rises, the blurb lights up word by word, then the Maltese line types itself in. */
+(function(){
+  var s = document.getElementById('believe');
+  if (!s || !window.requestAnimationFrame) return;
+  var pin = s.querySelector('.blv-pin');
+  var head = [].slice.call(s.querySelectorAll('h2 .w'));
+  var mLine = s.querySelector('.blv-m'), src = s.querySelector('.blv-s');
+  function split(el, byChar){
+    var out = [];
+    (function walk(node){
+      [].slice.call(node.childNodes).forEach(function(n){
+        if (n.nodeType === 3){
+          var f = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(part){
+            if (!part) return;
+            if (/^\s+$/.test(part)){ f.appendChild(document.createTextNode(part)); return; }
+            var w = document.createElement('span'); w.className = 'w';
+            if (byChar){ Array.from(part).forEach(function(ch){ var c = document.createElement('span'); c.textContent = ch; w.appendChild(c); out.push(c); }); }
+            else { w.textContent = part; out.push(w); }
+            f.appendChild(w);
+          });
+          n.parentNode.replaceChild(f, n);
+        } else if (n.nodeType === 1) walk(n);
+      });
+    })(el);
+    return out;
+  }
+  var words = split(s.querySelector('.blv-b'), false), chars = split(mLine, true);
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  s.classList.add('blv-on');
+  function cl(x){ return x < 0 ? 0 : x > 1 ? 1 : x; }
+  function ease(x){ return x * x * (3 - 2 * x); }
+  function ramp(t, a, d){ return ease(cl((t - a) / d)); }
+  var queued = false;
+  function draw(){
+    queued = false;
+    var vh = window.innerHeight, r = s.getBoundingClientRect(), H = s.offsetHeight, d, total;
+    if (H > vh * 1.5){ d = vh * 0.55 - r.top; total = vh * 0.55 + (H - vh); }
+    else { d = vh * 0.9 - r.top; total = vh * 0.75; }
+    var t = cl(d / total), i, e;
+    for (i = 0; i < head.length; i++){
+      e = ramp(t, i * 0.05, 0.1);
+      head[i].style.opacity = (0.08 + 0.92 * e).toFixed(3);
+      head[i].style.transform = still ? '' : 'translateY(' + ((1 - e) * 0.28).toFixed(3) + 'em)';
+    }
+    var n = words.length, span = 0.5;
+    for (i = 0; i < n; i++){
+      e = ramp(t, 0.14 + (i / n) * span, 0.06);
+      words[i].style.opacity = (0.14 + 0.86 * e).toFixed(3);
+    }
+    var m = chars.length;
+    for (i = 0; i < m; i++){
+      e = ramp(t, 0.68 + (i / m) * 0.13, 0.02);
+      chars[i].style.opacity = e.toFixed(3);
+    }
+    e = ramp(t, 0.66, 0.16);
+    mLine.style.transform = still ? '' : 'translateY(' + ((1 - e) * 10).toFixed(1) + 'px)';
+    e = ramp(t, 0.84, 0.05);
+    src.style.opacity = e.toFixed(3);
+    pin.style.setProperty('--g', (0.45 + 0.55 * ramp(t, 0.6, 0.24)).toFixed(3));
+  }
+  function ask(){ if (!queued){ queued = true; requestAnimationFrame(draw); } }
+  window.addEventListener('scroll', ask, { passive: true });
+  window.addEventListener('resize', ask);
+  window.addEventListener('pageshow', ask);
+  draw();
 })();
 
 </script>
