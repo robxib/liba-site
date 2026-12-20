@@ -17,6 +17,8 @@
 <meta property="og:image" content="https://liba-azure.vercel.app/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-wdth-italic.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var r=document.documentElement;r.className+=" js";window.__libaReady=function(){if(/\bis-ready\b/.test(r.className))return;r.className+=" is-ready";try{document.dispatchEvent(new Event("liba:ready"))}catch(e){}};setTimeout(window.__libaReady,10000)})()</script>
 <style>
 @font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Archivo';font-style:italic;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-ext-wdth-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -80,7 +82,7 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 .cw-cross{left:80%;top:4%;width:15%;filter:blur(3px);opacity:.7;animation:fl 11s ease-in-out infinite}.cw-heart{left:86%;top:50%;width:8%;animation:fl 7s ease-in-out -2s infinite}.cw-star{left:6%;top:58%;width:5%;filter:blur(1px);animation:fl2 9s ease-in-out -4s infinite}
 @keyframes rv{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 @supports (animation-timeline: view()){@media (prefers-reduced-motion:no-preference){
-.hero-copy>div>*,.sec h2,.sec p,.sec>div>div>span:first-child,.dropgrid>a,.reel figure,#join form>*{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}
+.sec h2,.sec p,.sec>div>div>span:first-child,.dropgrid>a,.reel figure,#join form>*{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}
 }}
 .reel figure{margin:0;display:flex;flex-direction:column;gap:10px;min-width:0}
 .reel img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#050506}
@@ -170,6 +172,28 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 @media (min-width:2200px){
 .crew{max-width:2200px;margin:0 auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask-composite:intersect}
 }
+
+html{background:#0B0B0C}
+/* First screen: sizes are reserved before the pictures arrive */
+.st-liba{width:auto;will-change:transform;backface-visibility:hidden}
+.st-cross,.st-heart,.st-star{height:auto}
+/* With JS the curtain waits for the hero. Without JS it stays on its timer, as before. */
+.js .ldr{animation:none;transition:opacity .55s ease,visibility 0s linear .55s}
+.js .ldr-m{animation:ldrin .45s ease backwards;transition:opacity .4s ease,transform .5s ease}
+.js .ldr-b{animation:none;transform:scaleX(var(--p,.06));transition:transform .4s ease}
+@keyframes ldrin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.js.is-ready .ldr{opacity:0;visibility:hidden}
+.js.is-ready .ldr-m{opacity:0;transform:translateY(-10px)}
+.js:not(.is-ready) .stage *{animation-play-state:paused!important}
+.js .stage img{transition:opacity .5s ease}
+.js .stage img:not(.in){opacity:0!important;animation-play-state:paused!important}
+html:not(.js) .hb-v{background:url(/assets/heart-loop-1920.c649bd29.jpg) 83% 50%/cover}html:not(.js) .rw-img{background:url(/assets/malta-loop-1080.16561efc.jpg) center/cover}
+.js .hero-copy>div>*{opacity:0;transform:translateY(22px)}
+.js.is-ready .hero-copy>div>*{opacity:1;transform:none;transition:opacity .7s ease .12s,transform .8s cubic-bezier(.2,.7,.2,1) .12s}
+.js.is-ready .hero-copy>div>*:nth-child(2){transition-delay:.2s}
+.js.is-ready .hero-copy>div>*:nth-child(3){transition-delay:.28s}
+.js.is-ready .hero-copy>div>*:nth-child(4){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.js .hero-copy>div>*,.js.is-ready .hero-copy>div>*{opacity:1;transform:none;transition:none}.js .ldr,.js .ldr-m,.js .ldr-b{transition-duration:.2s}.js .ldr-m{animation:none}}
 </style>
 </head>
 <body>
@@ -187,12 +211,12 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 
 <section id="top" class="hero">
 <div class="stage" role="img" aria-label="A red LIBA holder with a black maxi lighter inside, swinging on a chrome chain, with a chrome Maltese cross, a red glass heart and a chrome star floating around it">
-<img class="st-bg" src="/assets/stage-bg.f45cd67e.jpg" alt="">
+<picture><source media="(max-width:820px)" srcset="/assets/stage-bg-1600.1967e6d6.jpg"><img class="st-bg" src="/assets/stage-bg.f45cd67e.jpg" srcset="/assets/stage-bg-1600.1967e6d6.jpg 1600w, /assets/stage-bg.f45cd67e.jpg 2400w" sizes="100vw" alt="" width="2400" height="1350" fetchpriority="high" decoding="async"></picture>
 <svg class="st-mark" viewBox="-1 -1 72 40" aria-hidden="true"><path fill="none" stroke="#E4E4E6" stroke-width="0.12" fill-rule="evenodd" d="M14.6 36.4 14.8 36.1 15.2 36.1 15.4 36.4 16.3 38.0 22.2 38.0 23.5 34.6 23.8 34.4 24.2 34.4 24.5 34.7 25.8 38.0 39.5 38.0 40.1 38.0 40.7 37.9 41.3 37.8 41.9 37.6 42.5 37.3 43.0 37.1 43.5 36.7 44.0 36.3 44.5 35.9 45.1 35.8 45.5 34.6 45.8 34.4 46.2 34.4 46.5 34.7 47.8 38.0 53.9 38.0 54.0 37.9 54.0 30.0 54.2 29.1 54.6 28.4 55.3 27.8 56.1 27.5 56.5 27.5 59.7 27.5 60.6 27.8 61.3 28.3 61.8 29.0 62.0 29.8 62.0 30.0 62.0 37.9 62.1 38.0 66.0 38.0 66.7 37.9 67.4 37.8 68.0 37.5 68.6 37.0 69.1 36.6 69.5 36.0 69.8 35.3 69.9 34.7 70.0 34.0 70.0 4.0 69.9 3.3 69.8 2.6 69.5 2.0 69.0 1.4 68.6 0.9 68.0 0.5 67.3 0.2 66.7 0.1 66.0 0.0 56.0 0.0 45.0 11.0 45.0 3.3 44.5 3.2 44.2 2.9 43.8 2.5 43.4 2.0 43.0 1.6 42.5 1.3 42.0 0.9 41.4 0.6 40.9 0.4 40.3 0.2 39.7 0.1 39.1 0.0 38.5 0.0 26.2 0.0 24.5 4.4 24.2 4.6 23.8 4.6 23.5 4.3 22.0 0.5 21.3 0.2 20.7 0.1 20.0 0.0 19.0 0.0 15.0 4.0 15.0 28.5 14.9 29.0 14.5 29.4 14.0 29.5 10.0 29.5 9.5 29.4 9.1 29.0 9.0 28.5 9.0 4.0 8.9 3.3 8.8 2.6 8.5 2.0 8.0 1.4 7.6 0.9 7.0 0.5 6.3 0.2 5.7 0.1 5.0 0.0 4.0 0.0 0.0 4.0 0.0 34.0 0.1 34.7 0.2 35.4 0.5 36.0 1.0 36.6 1.4 37.1 2.0 37.5 2.7 37.8 3.3 37.9 4.0 38.0 13.7 38.0ZM34.0 14.0 33.2 13.9 32.5 13.6 31.8 13.1 31.4 12.5 31.1 11.7 31.0 11.0 31.1 10.2 31.4 9.5 31.9 8.8 32.5 8.4 33.3 8.1 34.0 8.0 37.0 8.0 37.8 8.1 38.5 8.4 39.2 8.9 39.6 9.5 39.9 10.3 40.0 11.0 39.9 11.8 39.6 12.5 39.1 13.2 38.5 13.6 37.7 13.9 37.0 14.0 34.0 14.0ZM56.7 19.0 55.8 18.8 55.0 18.3 54.3 17.6 54.0 16.7 54.1 15.7 54.4 14.8 55.0 14.1 55.9 13.7 56.8 13.5 59.5 13.5 60.5 13.8 61.2 14.3 61.8 15.1 62.0 16.1 61.9 17.0 61.5 17.9 60.8 18.5 59.9 18.9 59.2 19.0 56.8 19.0ZM45.8 23.1 45.6 22.9 42.3 19.6 41.8 18.9 41.5 18.0 41.6 17.2 41.9 16.4 42.4 15.7 43.1 15.3 44.0 15.1 44.8 15.2 45.6 15.5 46.0 15.8 46.7 15.3 47.5 15.1 48.4 15.1 49.2 15.4 49.9 16.0 50.3 16.7 50.5 17.6 50.4 18.4 50.0 19.2 49.7 19.6 46.4 22.9 46.0 23.1ZM33.7 30.0 32.8 29.8 32.0 29.3 31.3 28.6 31.0 27.7 31.1 26.7 31.4 25.8 32.0 25.1 32.9 24.7 33.8 24.5 38.3 24.5 39.2 24.7 40.0 25.2 40.7 25.9 41.0 26.8 40.9 27.8 40.6 28.7 40.0 29.4 39.1 29.8 38.2 30.0 33.8 30.0Z"/></svg>
-<img class="st-l st-cross" src="/assets/sigil-cross.716c6801.webp" alt="">
-<img class="st-l st-liba" src="/assets/hero-liba.ca6ce175.webp" alt="">
-<img class="st-l st-star" src="/assets/sigil-star.af72f184.webp" alt="">
-<img class="st-l st-heart" src="/assets/sigil-heart.bf6bd014.webp" alt="">
+<img class="st-l st-cross" src="/assets/sigil-cross.716c6801.webp" srcset="/assets/sigil-cross-640.4dca2b1f.webp 640w, /assets/sigil-cross.716c6801.webp 1384w" sizes="(max-width:820px) 44vw, 17vw" width="1384" height="1411" alt="" decoding="async">
+<img class="st-l st-liba" src="/assets/hero-liba.ca6ce175.webp" srcset="/assets/hero-liba-700.ef2cf8e2.webp 700w, /assets/hero-liba.ca6ce175.webp 1056w" sizes="(max-width:820px) 58vw, 24vw" width="1056" height="2660" alt="" fetchpriority="high" decoding="async">
+<img class="st-l st-star" src="/assets/sigil-star.af72f184.webp" srcset="/assets/sigil-star-320.c75bd621.webp 320w, /assets/sigil-star.af72f184.webp 1513w" sizes="(max-width:820px) 13vw, 7vw" width="1513" height="1601" alt="" decoding="async">
+<img class="st-l st-heart" src="/assets/sigil-heart.bf6bd014.webp" srcset="/assets/sigil-heart-480.46a10252.webp 480w, /assets/sigil-heart.bf6bd014.webp 1124w" sizes="(max-width:820px) 21vw, 10vw" width="1124" height="1055" alt="" decoding="async">
 </div>
 <div class="hero-copy" style="position: relative; width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 48px max(4vw, 16px); box-sizing: border-box">
 <div style="max-width: 560px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start">
@@ -206,6 +230,42 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 </div>
 </div>
 </section>
+<script>
+/* The curtain lifts when the first screen is loaded and decoded, not on a timer.
+   Until then the hero holds its first frame, so the swing always starts clean.
+   If the connection is very slow the curtain lifts anyway after MAX, and each picture fades in when it is ready. */
+(function(){
+  var root = document.documentElement, ready = window.__libaReady;
+  if (!ready) return;
+  if (!window.Promise) { ready(); return; }
+  var t0 = Date.now(), MIN = 1150, MAX = 8000, done = false;
+  var bar = document.querySelector('.ldr-b');
+  var imgs = [].slice.call(document.querySelectorAll('#top .stage img'));
+  var total = imgs.length + 2, got = 0;
+  function step(){ got++; if (bar) bar.style.setProperty('--p', Math.min(1, 0.06 + 0.94 * got / total).toFixed(3)); }
+  function one(img){
+    return new Promise(function(res){
+      function fin(){ img.classList.add('in'); step(); res(); }
+      function dec(){ if (img.decode) img.decode().then(fin, fin); else fin(); }
+      if (img.complete) { if (img.naturalWidth) dec(); else fin(); }
+      else { img.addEventListener('load', dec, { once: true }); img.addEventListener('error', fin, { once: true }); }
+    });
+  }
+  function font(spec, text){
+    var p = (document.fonts && document.fonts.load) ? document.fonts.load(spec, text) : Promise.resolve();
+    return p.then(step, step);
+  }
+  function go(){
+    if (done) return; done = true;
+    setTimeout(function(){ requestAnimationFrame(ready); }, Math.max(0, MIN - (Date.now() - t0)));
+  }
+  Promise.all(imgs.map(one).concat([
+    font('900 40px Archivo', 'Your favourite word.'),
+    font('italic 800 12px Archivo', 'Drop 001')
+  ])).then(go);
+  setTimeout(go, MAX);
+})();
+</script>
 
 <section id="believe" class="blv" aria-labelledby="blv-h">
 <div class="blv-pin">
@@ -226,8 +286,8 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 <div class="dropgrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 40px 28px">
 <a class="card" href="/liba?c=iswed" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
 <div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
-<img class="main sway" src="/assets/card-sewda.120a7254.webp" alt="LIBA Sewda, black, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: 0s">
-<img class="alt" src="/assets/card-sewda-alt.da3ced71.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+<img class="main sway" src="/assets/card-sewda.120a7254.webp" alt="LIBA Sewda, black, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: 0s" loading="lazy" decoding="async">
+<img class="alt" src="/assets/card-sewda-alt.da3ced71.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain" loading="lazy" decoding="async">
 </div>
 <span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
 <span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Sewda</span>
@@ -236,8 +296,8 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 </a>
 <a class="card" href="/liba?c=ahmar" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
 <div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
-<img class="main sway" src="/assets/card-hamra.fdccce81.webp" alt="LIBA Ħamra, red, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -1.3s">
-<img class="alt" src="/assets/card-hamra-alt.b442f574.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+<img class="main sway" src="/assets/card-hamra.fdccce81.webp" alt="LIBA Ħamra, red, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -1.3s" loading="lazy" decoding="async">
+<img class="alt" src="/assets/card-hamra-alt.b442f574.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain" loading="lazy" decoding="async">
 </div>
 <span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
 <span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Ħamra</span>
@@ -246,8 +306,8 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 </a>
 <a class="card" href="/liba?c=abjad" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
 <div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
-<img class="main sway" src="/assets/card-bajda.fea5d01e.webp" alt="LIBA Bajda, white, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -2.6s">
-<img class="alt" src="/assets/card-bajda-alt.23e23e37.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+<img class="main sway" src="/assets/card-bajda.fea5d01e.webp" alt="LIBA Bajda, white, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -2.6s" loading="lazy" decoding="async">
+<img class="alt" src="/assets/card-bajda-alt.23e23e37.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain" loading="lazy" decoding="async">
 </div>
 <span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
 <span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Bajda</span>
@@ -256,8 +316,8 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 </a>
 <a class="card" href="/liba?c=blu" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #E4E4E6; text-align: center; padding: 0 12px 22px">
 <div style="position: relative; width: 100%; aspect-ratio: 2 / 3">
-<img class="main sway" src="/assets/card-blu.93221ba0.webp" alt="LIBA Blu, blue, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -3.9s">
-<img class="alt" src="/assets/card-blu-alt.2be6885a.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+<img class="main sway" src="/assets/card-blu.93221ba0.webp" alt="LIBA Blu, blue, hanging on a chrome ring and chain with a black maxi lighter in it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation-delay: -3.9s" loading="lazy" decoding="async">
+<img class="alt" src="/assets/card-blu-alt.2be6885a.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain" loading="lazy" decoding="async">
 </div>
 <span style="background: #C8102E; color: #FFFFFF; font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 8px; text-transform: uppercase">Drop 001</span>
 <span class="nm" style="font-size: 16px; font-weight: 900; letter-spacing: 0.02em; text-transform: uppercase">LIBA Blu</span>
@@ -270,7 +330,7 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 
 
 <section class="hb">
-<video class="hb-v" src="/assets/heart-loop.ec8484b8.mp4" poster="/assets/heart-loop.3bd51eed.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="A white LIBA hanging on its chain. The lighter inside changes from red to blue to yellow to green, and the heart window and the glow behind it change colour with it."></video>
+<video class="hb-v" src="/assets/heart-loop.ec8484b8.mp4" data-poster="/assets/heart-loop.3bd51eed.jpg" data-poster-sm="/assets/heart-loop-1920.c649bd29.jpg" data-loop="" muted="" loop="" playsinline="" preload="none" aria-label="A white LIBA hanging on its chain. The lighter inside changes from red to blue to yellow to green, and the heart window and the glow behind it change colour with it."></video>
 <div class="hb-t sec"><div style="max-width: 500px; display: flex; flex-direction: column; gap: 20px">
 <span style="align-self: flex-start; background: #2E2F33; color: #E4E4E6; font-size: 12px; font-weight: 800; font-style: italic; letter-spacing: 0.06em; padding: 3px 9px; text-transform: uppercase">01 · The heart</span>
 <h2 style="margin: 0; font-size: clamp(36px, 4vw, 60px); line-height: 0.95; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.02em">The heart is a window.</h2>
@@ -285,7 +345,7 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 <h2 style="margin: 0; font-size: clamp(36px, 4vw, 60px); line-height: 0.95; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -0.02em">Red and white.</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B9B9BF; max-width: 480px">From the island, for the island first. Red and white like the flag, and every colour named in Maltese. Bajda, red lighter, red heart: the one we'd carry.</p>
 </div></div>
-<video class="rw-img" src="/assets/malta-loop.1199c084.mp4" poster="/assets/malta-loop.a95606cd.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="A white LIBA hanging on a chrome chain against a deep red glow. A red lighter slides up into it and clicks home, the LIBA swings twice, then a flick lights a flame that curls up beside the lighter head before it goes out and the lighter slides back down."></video>
+<video class="rw-img" src="/assets/malta-loop.1199c084.mp4" data-poster="/assets/malta-loop.a95606cd.jpg" data-poster-sm="/assets/malta-loop-1080.16561efc.jpg" data-loop="" muted="" loop="" playsinline="" preload="none" aria-label="A white LIBA hanging on a chrome chain against a deep red glow. A red lighter slides up into it and clicks home, the LIBA swings twice, then a flick lights a flame that curls up beside the lighter head before it goes out and the lighter slides back down."></video>
 </section>
 
 <section id="click" class="clk" aria-labelledby="click-h" style="background-color: #08080A; background-image: linear-gradient(rgba(228,228,230,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(228,228,230,0.045) 1px, transparent 1px); background-size: 28px 28px; color: #E4E4E6; border-top: 1px solid #1C1D20; border-bottom: 1px solid #1C1D20">
@@ -430,7 +490,7 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 </section>
 
 <section aria-label="The four colourways" style="position: relative; margin-top: 40px">
-<img src="/assets/four-colours.0a2a4199.jpg" alt="All four LIBA colourways hanging on chrome chains in the dark" class="float-img" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover">
+<img src="/assets/four-colours.0a2a4199.jpg" alt="All four LIBA colourways hanging on chrome chains in the dark" class="float-img" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover" loading="lazy" decoding="async">
 <div style="position: absolute; left: 0; right: 0; bottom: 5%; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 16px; text-align: center">
 <p style="margin: 0; font-size: clamp(26px, 3.6vw, 54px); line-height: 1; font-weight: 900; font-stretch: 125%; letter-spacing: -0.01em; text-transform: uppercase; color: #F2F2F4">Pick your colour. Find your people.</p>
 <p style="margin: 0; font-size: clamp(12px, 1.2vw, 16px); font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase; color: #B9B9BF">Sewda · Ħamra · Bajda · Blu</p>
@@ -461,14 +521,14 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
 
 <section id="join" style="position: relative; padding: 0 0 96px; box-sizing: border-box">
 <div class="crew" role="img" aria-label="All four LIBA colours hanging on chrome chains in the dark at different depths, with a chrome Maltese cross, a red glass heart and a chrome star floating around them">
-<img class="crew-bg" src="/assets/stage-bg.f45cd67e.jpg" alt="">
-<img class="cw cw1" src="/assets/card-sewda.120a7254.webp" alt="">
-<img class="cw cw4" src="/assets/card-blu.93221ba0.webp" alt="">
-<img class="st-l cw-cross" src="/assets/sigil-cross.716c6801.webp" alt="">
-<img class="cw cw3" src="/assets/card-bajda.fea5d01e.webp" alt="">
-<img class="cw cw2" src="/assets/card-hamra.fdccce81.webp" alt="">
-<img class="st-l cw-star" src="/assets/sigil-star.af72f184.webp" alt="">
-<img class="st-l cw-heart" src="/assets/sigil-heart.bf6bd014.webp" alt="">
+<picture><source media="(max-width:820px)" srcset="/assets/stage-bg-1600.1967e6d6.jpg"><img class="crew-bg" src="/assets/stage-bg.f45cd67e.jpg" srcset="/assets/stage-bg-1600.1967e6d6.jpg 1600w, /assets/stage-bg.f45cd67e.jpg 2400w" sizes="100vw" alt="" loading="lazy" decoding="async"></picture>
+<img class="cw cw1" src="/assets/card-sewda.120a7254.webp" alt="" loading="lazy" decoding="async">
+<img class="cw cw4" src="/assets/card-blu.93221ba0.webp" alt="" loading="lazy" decoding="async">
+<img class="st-l cw-cross" src="/assets/sigil-cross.716c6801.webp" srcset="/assets/sigil-cross-640.4dca2b1f.webp 640w, /assets/sigil-cross.716c6801.webp 1384w" sizes="(max-width:820px) 40vw, 15vw" alt="" loading="lazy" decoding="async">
+<img class="cw cw3" src="/assets/card-bajda.fea5d01e.webp" alt="" loading="lazy" decoding="async">
+<img class="cw cw2" src="/assets/card-hamra.fdccce81.webp" alt="" loading="lazy" decoding="async">
+<img class="st-l cw-star" src="/assets/sigil-star.af72f184.webp" srcset="/assets/sigil-star-320.c75bd621.webp 320w, /assets/sigil-star.af72f184.webp 1513w" sizes="(max-width:820px) 11vw, 5vw" alt="" loading="lazy" decoding="async">
+<img class="st-l cw-heart" src="/assets/sigil-heart.bf6bd014.webp" srcset="/assets/sigil-heart-480.46a10252.webp 480w, /assets/sigil-heart.bf6bd014.webp 1124w" sizes="(max-width:820px) 18vw, 8vw" alt="" loading="lazy" decoding="async">
 <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 24%; background: linear-gradient(to bottom, rgba(11,11,12,0), #0B0B0C)"></div>
 </div>
 <div class="join-form" style="position: relative; display: flex; justify-content: center; padding: 0 max(4vw, 16px); margin-top: -20px">
@@ -534,26 +594,35 @@ a{color:#E4E4E6}a:hover{color:#FFFFFF}
   });
 })();
 
-/* Keep the looping videos running for as long as the page is open: browsers can pause muted
-   autoplay video (tab hidden, power saving, scrolled away and back), so nudge them back on. */
+/* The looping videos stay out of the way of the first screen: their posters are fetched once the hero is up,
+   and each video loads and starts when you scroll near it.
+   Once started they are kept running: browsers can pause muted video (tab hidden, power saving), so nudge them back on. */
 (function(){
-  var vs = [].slice.call(document.querySelectorAll('video[autoplay]'));
+  var vs = [].slice.call(document.querySelectorAll('video[data-loop]'));
   if (!vs.length) return;
-  function kick(){
-    if (document.hidden) return;
-    vs.forEach(function(v){
-      if (v.paused || v.ended){ v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
-    });
-  }
+  var small = window.matchMedia && matchMedia('(max-width: 820px)').matches;
+  function poster(v){ if (v.poster) return; var p = (small && v.getAttribute('data-poster-sm')) || v.getAttribute('data-poster'); if (p) v.poster = p; }
+  function posters(){ vs.forEach(poster); }
+  function play(v){ v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+  function kick(){ if (document.hidden) return; vs.forEach(function(v){ if (v.__on && (v.paused || v.ended)) play(v); }); }
+  function start(v){ if (v.__on) return; v.__on = true; poster(v); v.preload = 'auto'; play(v); }
   vs.forEach(function(v){
     v.loop = true;
     v.addEventListener('ended', function(){ v.currentTime = 0; kick(); });
   });
+  if (/\bis-ready\b/.test(document.documentElement.className)) setTimeout(posters, 400);
+  else document.addEventListener('liba:ready', function(){ setTimeout(posters, 400); });
+  setTimeout(posters, 10000);
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ start(e.target); io.unobserve(e.target); } });
+    }, { rootMargin: '150% 0px' });
+    vs.forEach(function(v){ io.observe(v); });
+  } else { vs.forEach(start); }
   document.addEventListener('visibilitychange', kick);
   window.addEventListener('pageshow', kick);
   window.addEventListener('focus', kick);
   setInterval(kick, 3000);
-  kick();
 })();
 
 /* We believe: the statement is written in as you scroll. The section pins for a moment;
